@@ -23,7 +23,7 @@ All inherit from base Enumerable class
 
 ## About Where
 
-When using where, exists, first; the supplied predicate must match the data.
+When calling where, exists, first from an Enumerable a number of ; the supplied predicate must match the shape of the data.
 funcref and object variations accept all data formats. 
 
 ```gdscript
@@ -44,10 +44,11 @@ employees.where({age=ops.gt(30)})
 # i.e. name=ops.eq("Al")
 employees.where({name="Al", age=ops.gt(30)})
 
-# valid if funcref takes one argument
+# valid if function takes one argument
 func _is_between_1_4(item):
 	return item > 1 and item < 4
-numbers.where(funcref(self, "_is_between_1_4"))
+
+numbers.where(self, "_is_between_1_4")
 
 # valid if user's class 'IsInRange' extends OperatorBase
 numbers.where(IsInRange.new(2,4))
