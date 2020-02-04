@@ -1,5 +1,7 @@
+# Operators
 [View in File](../../blob/master/addons/fakeo_db/scripts/Operators.gd)
 
+## Overview
 Operators take a single value (in 'eval(item)') and return a boolean
 
 * HasField
