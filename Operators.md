@@ -1,4 +1,4 @@
-[View in File](../master/addons/fakeo_db/scripts/Operators.gd)
+[View in File](../../blob/master/addons/fakeo_db/scripts/Operators.gd)
 
 Operators take a single value (in 'eval(item)') and return a boolean
 
