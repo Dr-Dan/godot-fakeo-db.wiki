@@ -1,6 +1,6 @@
 # Enumerables
 
-[View file](../../blob/master/addons/fakeo_db/scripts/Enumerables.gd)
+[View file](https://github.com/Dr-Dan/godot-fakeo-db/blob/master/addons/fakeo_db/scripts/Enumerables.gd)
 
 ## Overview
 
