@@ -6,5 +6,5 @@ An attempt to replicate Linq/MongoDB behaviors in GDScript. This makes it much e
 
 ## Index
 * [Example usage](Quick-Example)
-* [Enumerables](../Enumerables)
-* [Operators](../Operators)
+* [Enumerables](Enumerables)
+* [Operators](Operators)
