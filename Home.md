@@ -2,7 +2,7 @@
 
 ## Fakeo-DB
 
-An attempt to replicate Linq/MongoDB behaviors in GDScript. This makes it much easier to manage game data.
+An addon that lets you query arrays of data with ease. Useful in games with more complicated data structures such as RPG, RTS. Born out of frustration while writing AI and GUI code where this addon can be particularly useful.
 
 ## Getting Started
 * [Example usage](Quick-Example)
