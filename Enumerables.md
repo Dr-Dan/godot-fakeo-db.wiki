@@ -1,6 +1,6 @@
 # Enumerables
 
-[View file](../master/addons/fakeo_db/scripts/Enumerables.gd)
+[View file](../../blob/master/addons/fakeo_db/scripts/Enumerables.gd)
 
 All inherit from base Enumerable class
 * List - wrap a list with this to use where, project etc.
