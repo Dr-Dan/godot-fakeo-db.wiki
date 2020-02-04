@@ -1,5 +1,5 @@
 # Operators
-[View in File](../../blob/master/addons/fakeo_db/scripts/Operators.gd)
+[View in File](https://github.com/Dr-Dan/godot-fakeo-db/blob/master/addons/fakeo_db/scripts/Operators.gd)
 
 ## Overview
 Operators take a single value (in 'eval(item)') and return a boolean
