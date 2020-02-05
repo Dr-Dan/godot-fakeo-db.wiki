@@ -24,7 +24,6 @@ All inherit from base Enumerable class
 ## About Where
 
 When calling where, exists, first from an Enumerable; the supplied predicate must match the shape of the data.
-funcref and object variations accept all data formats. 
 
 ```gdscript
 
